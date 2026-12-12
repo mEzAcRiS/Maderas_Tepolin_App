@@ -1,0 +1,88 @@
+package com.cris.maderastepolinapp.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Marca
+val VinoTepolin = Color(0xFF4A001F)
+val VinoSuave = Color(0xFF6B0A32)
+val VinoContenedorClaro = Color(0xFFF4E4EA)
+val VinoContenedorOscuro = Color(0xFF6B0A32)
+
+val OcreMadera = Color(0xFFC4740E)
+val OcreTexto = Color(0xFF8A4F00)
+val OcreContenedorClaro = Color(0xFFF9EAD6)
+val OcreSobreContenedorClaro = Color(0xFF5A2E00)
+val OcreContenedorOscuro = Color(0xFF5A3A00)
+val OcreSobreContenedorOscuro = Color(0xFFFBE3C0)
+
+// Neutros claros
+val BlancoPuro = Color(0xFFFFFFFF)
+val BlancoCalido = Color(0xFFFFFDF9)
+val CremaAserrin = Color(0xFFFAF7F2)
+val ArenaClaro = Color(0xFFE6DFD5)
+val ArenaBordeSuave = Color(0xFFF0EAE2)
+val ArenaSuperficie = Color(0xFFF3EFE8)
+val ArenaSuperficieAlta = Color(0xFFF1EAE0)
+val ArenaSuperficieMax = Color(0xFFEBE4D9)
+val ArenaContenedor = Color(0xFFF7F2EA)
+val ArenaSombra = Color(0xFFE0D8CD)
+val CarbonCorteza = Color(0xFF231A16)
+val CastorGrisaceo = Color(0xFF665A54)
+val CarbonInverso = Color(0xFF3A2F2B)
+val CremaInversa = Color(0xFFF8F0E8)
+
+// Semánticos claros
+val VerdePino = Color(0xFF2E6F40)
+val VerdePinoSuave = Color(0xFFE3F1E8)
+val VerdePinoContenedor = Color(0xFF0B3A1F)
+val AmbarAlerta = Color(0xFFD9822B)
+val AmbarTexto = Color(0xFFA65F00)
+val AmbarSuave = Color(0xFFFBEBD8)
+val AmbarContenedor = Color(0xFF5A3200)
+val RojoCedro = Color(0xFFB8292F)
+val RojoCedroSuave = Color(0xFFF8E1E2)
+val RojoCedroContenedor = Color(0xFF5C0A0E)
+
+// Neutros oscuros
+val NocheFondo = Color(0xFF1A1114)
+val NocheSuperficie = Color(0xFF21181B)
+val NocheSuperficieBaja = Color(0xFF1D1417)
+val NocheSuperficieMin = Color(0xFF140D0F)
+val NocheSuperficieAlta = Color(0xFF2B2024)
+val NocheSuperficieMax = Color(0xFF36292E)
+val NocheSuperficieVariante = Color(0xFF3A2C31)
+val NocheSuperficieBrillante = Color(0xFF3E3035)
+val NocheTexto = Color(0xFFF3E9E4)
+val NocheTextoSecundario = Color(0xFFCDBDB6)
+val NocheBorde = Color(0xFF7E6A6E)
+val NocheBordeSuave = Color(0xFF4B3C40)
+val NocheSuperficieInversa = Color(0xFFF3E9E4)
+val NocheSobreInverso = Color(0xFF2A1F23)
+
+// Marca oscura
+val NocheVinoPrimario = Color(0xFFE8A6BC)
+val NocheSobreVino = Color(0xFF4A001F)
+val NocheVinoContenedor = Color(0xFF6B0A32)
+val NocheSobreVinoContenedor = Color(0xFFFFD9E5)
+val NocheOcre = Color(0xFFF0B36A)
+val NocheSobreOcre = Color(0xFF3A2200)
+val NocheOcreContenedor = Color(0xFF5A3A00)
+val NocheSobreOcreContenedor = Color(0xFFFBE3C0)
+val NocheVinoTerciario = Color(0xFFE8A6BC)
+val NocheSobreTerciario = Color(0xFF4A001F)
+val NocheTerciarioContenedor = Color(0xFF5A102C)
+val NocheSobreTerciarioContenedor = Color(0xFFFFD9E5)
+
+// Semánticos oscuros
+val NocheVerde = Color(0xFF7FD196)
+val NocheSobreVerde = Color(0xFF00391B)
+val NocheVerdeContenedor = Color(0xFF14532D)
+val NocheSobreVerdeContenedor = Color(0xFFB7F7C8)
+val NocheAmbar = Color(0xFFF0B36A)
+val NocheSobreAmbar = Color(0xFF402A00)
+val NocheAmbarContenedor = Color(0xFF5C3A00)
+val NocheSobreAmbarContenedor = Color(0xFFFFE3B8)
+val NocheRojo = Color(0xFFFFB4AB)
+val NocheSobreRojo = Color(0xFF690005)
+val NocheRojoContenedor = Color(0xFF93000A)
+val NocheSobreRojoContenedor = Color(0xFFFFDAD6)
